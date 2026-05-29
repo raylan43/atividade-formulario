@@ -57,8 +57,6 @@ function processar_formulario(){
 
         <p><strong>Idade:</strong> ${idade}</p>
 
-        <p><strong>Cor favorita:</strong> ${cor}</p>
-
         <p><strong>País:</strong> ${pais}</p>
 
         <p><strong>Habilidades:</strong>
